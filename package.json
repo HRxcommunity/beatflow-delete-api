@@ -1,0 +1,9 @@
+{
+  "name": "beatflow-delete-api",
+  "version": "1.0.0",
+  "description": "Vercel serverless function to delete Cloudinary audio after Together session ends",
+  "private": true,
+  "dependencies": {
+    "cloudinary": "^2.5.0"
+  }
+}
